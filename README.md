@@ -24,6 +24,7 @@ A curated list of awesome open source Android applications.
   - [Media](#media)
   - [Recorder](#recorder)
   - [SMS](#sms)
+  - [Chat](#chat)
   - [System Utilities](#system-utilities)
   - [Tools](#tools)
   - [Translator](#translator)
@@ -230,6 +231,12 @@ A privacy focused voice and screen recorder app.
 <img src="https://f-droid.org/assets/ic_repo_app_default_KNN008Z2K7VNPZOFLMTry3JkfFYPxVGDopS1iwWe5wo=.png" alt="Icon" width="20" height="20"/> **QKSMS** - [com.moez.QKSMS](https://f-droid.org/en/packages/com.moez.QKSMS/) (~32 MiB) 🌟🌚
 
 Replacement for the stock messaging app.
+
+### Chat
+
+<img src="https://raw.githubusercontent.com/bitchballout/yoio-bot/main/icon.png" alt="Icon" width="20" height="20"/> **yoio** - [com.pedroca.yoio](https://github.com/bitchballout/yoio-bot) (~1 MiB) 🌚3️⃣
+
+Brazilian open source (MIT) rule-based chatbot, with no AI and no language model. It learns from conversation, builds its own sentences and researches public sources internally. Website: https://yoio.is-a.software. Available from its own F-Droid repository: https://bitchballout.github.io/yoio-fdroid/repo
 
 ### System Utilities
 
